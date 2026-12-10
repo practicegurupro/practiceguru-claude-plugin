@@ -1,6 +1,6 @@
 ---
 name: month-pack
-description: Use when an Indian CA or tax firm asks for this month's (or this week's) due date pack, client reminders, or "poster and message for the month". Lists the coming GST / income tax / TDS due dates, gives a poster link for each, and writes the client WhatsApp + email reminder, using the PracticeGuru connector.
+description: "Use when an Indian CA or tax firm asks for this month's (or this week's) due date pack, client reminders, or 'poster and message for the month'. Lists the coming GST / income tax / TDS due dates, gives a poster link for each, and writes the client WhatsApp + email reminder, using the PracticeGuru connector."
 ---
 
 # Monthly due date pack

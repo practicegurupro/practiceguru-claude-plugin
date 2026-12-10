@@ -1,6 +1,6 @@
 ---
 name: weekly-due-dates
-description: Use when an Indian CA, tax practitioner or business asks what is due this week, today or in the next few days (GST, income tax, TDS, ROC, PF/ESI). Lists the dates from the PracticeGuru connector.
+description: "Use when an Indian CA, tax practitioner or business asks what is due this week, today or in the next few days (GST, income tax, TDS, ROC, PF/ESI). Lists the dates from the PracticeGuru connector."
 ---
 
 # This week's due dates

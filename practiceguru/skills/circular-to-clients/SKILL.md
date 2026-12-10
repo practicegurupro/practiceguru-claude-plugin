@@ -1,6 +1,6 @@
 ---
 name: circular-to-clients
-description: Use when a CA pastes or uploads a new CBDT / CBIC / GST Council circular, notification or press release and wants to tell clients about it in plain words (WhatsApp + email, English / Hindi / Hinglish).
+description: "Use when a CA pastes or uploads a new CBDT / CBIC / GST Council circular, notification or press release and wants to tell clients about it in plain words (WhatsApp + email, English / Hindi / Hinglish)."
 ---
 
 # Circular to client message

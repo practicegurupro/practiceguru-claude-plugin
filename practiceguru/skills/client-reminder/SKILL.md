@@ -1,6 +1,6 @@
 ---
 name: client-reminder
-description: Use when a CA or tax firm wants a ready WhatsApp message and email for its clients: a due date reminder, a documents list (ITR, GST, audit), a fee reminder or festival wishes, in English, Hindi or Hinglish.
+description: "Use when a CA or tax firm wants a ready WhatsApp message and email for its clients: a due date reminder, a documents list (ITR, GST, audit), a fee reminder or festival wishes, in English, Hindi or Hinglish."
 ---
 
 # Client reminder (WhatsApp + email)

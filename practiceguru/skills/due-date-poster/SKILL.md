@@ -1,6 +1,6 @@
 ---
 name: due-date-poster
-description: Use when a CA or tax firm wants a due date poster (for WhatsApp status, Instagram or Facebook) with its firm name and phone, for a GST, income tax or TDS date this month.
+description: "Use when a CA or tax firm wants a due date poster (for WhatsApp status, Instagram or Facebook) with its firm name and phone, for a GST, income tax or TDS date this month."
 ---
 
 # Free due date poster
