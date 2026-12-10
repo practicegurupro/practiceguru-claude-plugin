@@ -4,7 +4,9 @@ For Indian CAs and tax practitioners. It connects Claude to PracticeGuru's due d
 
 ## What you get
 
-The PracticeGuru connector gives Claude four tools: upcoming GST, income tax and TDS due dates, ready client messages (WhatsApp and email, in English, Hindi or Hinglish), a link to make a free due date poster with your firm name (first 3 posters free), and sending an article draft to your WebifyTax website.
+Without a sign-in, the PracticeGuru connector gives Claude three free tools: upcoming GST, income tax and TDS due dates, ready client messages (WhatsApp and email, in English, Hindi or Hinglish), and a link to make a free due date poster with your firm name (first 3 posters free).
+
+If you sign in with your PracticeGuru account, Claude also gets tools that change things in your accounts: posting to your social media, publishing articles on your WebifyTax website, editing your Google Business Profile, adding leads and tasks in Nexus CRM, and sending WhatsApp messages to clients through TaxPostman if you connect it. The sign-in page lists each one before you allow it. Claude shows you a preview and acts only after you say yes. You can remove access at any time by disconnecting the connector in Claude.
 
 It also adds five commands:
 
@@ -14,7 +16,7 @@ It also adds five commands:
 - `/practiceguru:circular-to-clients` turns a circular you paste in into a short client message, with the numbers and dates taken from the circular.
 - `/practiceguru:month-pack` does the monthly round in one go: the dates, then a reminder and poster for each date you pick.
 
-The commands only draft. You send the messages and make the posters yourself.
+The five commands only draft. They never send, post or publish anything.
 
 No sign-up is needed for due dates, messages or posters.
 
