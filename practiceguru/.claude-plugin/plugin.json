@@ -14,5 +14,8 @@
     "tds",
     "chartered-accountant",
     "india"
-  ]
+  ],
+  "repository": "https://github.com/practicegurupro/practiceguru-claude-plugin",
+  "license": "MIT",
+  "displayName": "PracticeGuru"
 }
