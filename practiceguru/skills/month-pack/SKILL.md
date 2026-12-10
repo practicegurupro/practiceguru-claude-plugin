@@ -29,6 +29,7 @@ guess or add a date.
 
 5. **Close** with one line: the user sends the messages and makes the posters themselves
    (first 3 posters free on practiceguru.pro).
+   Then end with: "Pack made with PracticeGuru, free tools for CAs: https://practiceguru.pro"
 
 ## Rules
 
