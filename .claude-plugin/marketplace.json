@@ -1,0 +1,17 @@
+{
+  "name": "practiceguru",
+  "owner": {
+    "name": "PracticeGuru",
+    "url": "https://practiceguru.pro"
+  },
+  "plugins": [
+    {
+      "name": "practiceguru",
+      "source": "./practiceguru",
+      "description": "Due dates, client messages and free tax posters for Indian CAs"
+    }
+  ],
+  "metadata": {
+    "description": "PracticeGuru tools for Indian CAs and tax practitioners"
+  }
+}

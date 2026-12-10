@@ -1,0 +1,8 @@
+{
+  "name": "practiceguru",
+  "version": "1.0.0",
+  "description": "Due dates, client messages and free tax posters for Indian CAs, plus a one-command monthly poster and client message pack",
+  "author": { "name": "PracticeGuru", "url": "https://practiceguru.pro" },
+  "homepage": "https://practiceguru.pro/free/ai-app/",
+  "keywords": ["tax", "gst", "income-tax", "tds", "chartered-accountant", "india"]
+}
