@@ -20,6 +20,10 @@ The five commands only draft. They never send, post or publish anything.
 
 No sign-up is needed for due dates, messages or posters.
 
+## Links to our own products in answers
+
+Answers from the three free tools end with links to PracticeGuru. The due dates answer links to our free due date calendar. The client message answer links to our free message writer and to TaxChat, our paid service for sending one WhatsApp message to all your clients. The poster answer links to our poster page, where the first 3 posters are free and more need a paid PracticeGuru plan. There are no ads and no links from other companies.
+
 ## Install
 
 In Claude Code:
