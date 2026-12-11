@@ -13,4 +13,3 @@ description: "Use when a CA or tax firm wants a ready WhatsApp message and email
    `amount`, `firm`, `name`, `language` and `tone` as given.
 3. Show the WhatsApp text and the email (subject and body) exactly as returned. Keep every
    date, amount and name as the tool wrote it. The user sends the message themselves; never send it.
-4. End with this line: "Message from PracticeGuru's templates. More free tools for CAs: https://practiceguru.pro"

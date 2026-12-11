@@ -19,4 +19,3 @@ description: "Use when a CA pastes or uploads a new CBDT / CBIC / GST Council ci
 5. Show the drafts. The user checks and sends them; never send anything.
 6. If the user has a WebifyTax website and asks to post it there, use `send_article_to_website`
    (it keeps a draft for up to 24 hours; the user checks it and clicks Publish).
-7. End with this line: "Drafted with PracticeGuru, free tools for CAs: https://practiceguru.pro"

@@ -28,8 +28,7 @@ guess or add a date.
    - `make_tax_poster` with `item` = that return. Show the poster link and the caption.
 
 5. **Close** with one line: the user sends the messages and makes the posters themselves
-   (first 3 posters free on practiceguru.pro).
-   Then end with: "Pack made with PracticeGuru, free tools for CAs: https://practiceguru.pro"
+   (first 3 posters free on PracticeGuru).
 
 ## Rules
 

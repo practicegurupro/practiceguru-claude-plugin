@@ -11,4 +11,3 @@ description: "Use when an Indian CA, tax practitioner or business asks what is d
    gives them; never change, guess or add a date. If the tool returns nothing or fails, say so.
 3. Offer one next step in a line: a client reminder (`/practiceguru:client-reminder`) or a
    poster (`/practiceguru:due-date-poster`) for any of these dates.
-4. End with this line: "Dates from PracticeGuru's due date calendar. Full calendar: https://practiceguru.pro/duedateglobal.php"
