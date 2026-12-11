@@ -8,7 +8,7 @@ Without a sign-in, the PracticeGuru connector gives Claude three free tools: upc
 
 If you sign in with your PracticeGuru account, Claude also gets tools that change things in your accounts: posting to your social media, publishing articles on your WebifyTax website, editing your Google Business Profile, adding leads and tasks in Nexus CRM, and sending WhatsApp messages to clients through TaxPostman if you connect it. The sign-in page lists each one before you allow it. Claude shows you a preview and acts only after you say yes. You can remove access at any time by disconnecting the connector in Claude.
 
-It also adds five commands:
+It also adds nine commands. The first five need no sign-up:
 
 - `/practiceguru:weekly-due-dates` lists what is due this week.
 - `/practiceguru:client-reminder` writes a WhatsApp message and email: a due date reminder, a documents list, a fee reminder or festival wishes.
@@ -16,7 +16,14 @@ It also adds five commands:
 - `/practiceguru:circular-to-clients` turns a circular you paste in into a short client message, with the numbers and dates taken from the circular.
 - `/practiceguru:month-pack` does the monthly round in one go: the dates, then a reminder and poster for each date you pick.
 
-The five commands only draft. They never send, post or publish anything.
+These four need you to sign in with PracticeGuru and use the products you already have:
+
+- `/practiceguru:morning-brief` shows today's work in one place: due dates in the next 3 days, who owes fees, renewals, clients still to send documents, posts waiting or failed, and new website enquiries.
+- `/practiceguru:fee-follow-up` lists unpaid fees and renewals from Nexus CRM with a reminder ready for each client. You send them; Claude notes in Nexus which ones went.
+- `/practiceguru:google-profile-weekly` covers the weekly Google profile round with Tax Local: last week's numbers, reply drafts for new reviews, one Google post and the top fixes.
+- `/practiceguru:circular-to-website` turns one circular into an article for your WebifyTax website, a poster and a client message.
+
+The first five commands only draft. The last four show a preview and ask before they post, publish or bill anything.
 
 No sign-up is needed for due dates, messages or posters.
 
