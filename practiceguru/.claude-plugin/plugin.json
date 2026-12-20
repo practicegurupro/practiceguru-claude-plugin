@@ -1,6 +1,6 @@
 {
   "name": "practiceguru",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Free tools for Indian CAs: due dates, client WhatsApp and email reminders, due date posters and circular-to-client messages",
   "author": {
     "name": "PracticeGuru",
@@ -17,5 +17,5 @@
   ],
   "repository": "https://github.com/practicegurupro/practiceguru-claude-plugin",
   "license": "MIT",
-  "displayName": "PracticeGuru"
+  "displayName": "Agentix by PracticeGuru"
 }

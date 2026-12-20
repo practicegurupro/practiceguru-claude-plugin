@@ -1,4 +1,4 @@
-# PracticeGuru plugin for Claude
+# Agentix by PracticeGuru: plugin for Claude
 
 For Indian CAs and tax practitioners. It connects Claude to PracticeGuru's due date calendar and adds one command for the monthly client round.
 
